@@ -12,6 +12,6 @@
   "license": "ISC",
   "dependencies": {
     "express": "^4.18.2",
-    "express-prometheus-middleware": "^1.2.0"
+    "express-prom-bundle": "^8.0.0"
   }
 }
